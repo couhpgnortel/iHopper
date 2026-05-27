@@ -1,0 +1,17 @@
+sell-prices:
+  cobblestone: 1
+  coal: 1.5
+  redstone: 1
+  lapis: 1
+  raw_copper: 2
+  raw_iron: 2.5
+  raw_gold: 3.5
+  copper_ingot: 3
+  iron_ingot: 3.5
+  gold_ingot: 4.5
+  diamond: 7
+  emerald: 10
+  iron_block: 31.5
+  gold_block: 40.5
+  diamond_block: 63
+  emerald_block: 90

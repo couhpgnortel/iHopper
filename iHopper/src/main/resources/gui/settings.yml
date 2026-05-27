@@ -1,0 +1,43 @@
+settings-menu:
+  title: "&8[&#CCEEDD&lSKYFREE&8] &8| Cài Đặt Kho"
+  size: 54
+  decorations:
+    - material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      slots: [0-8, 45-53]
+    - material: LIME_STAINED_GLASS_PANE
+      name: " "
+      slots: [18, 26, 27, 35]
+  auto-pickup-button:
+    slot: 20
+    material: HOPPER
+    name: "&8[&e⚙&8] &eTự Động Nhặt: {setting_auto_pickup}"
+    lore:
+      - ""
+      - " &7Bật/Tắt tự động nhặt item "
+      - " &7thuộc khoáng sản trong kho."
+      - ""
+  mine-to-storage-button:
+    slot: 22
+    material: DIAMOND_PICKAXE
+    name: "&8[&e⚙&8] &eĐào Vào Kho: {setting_mine_to_storage}"
+    lore:
+      - ""
+      - " &7Nếu bật: đào sẽ đưa vào kho."
+      - " &7Nếu tắt: đào sẽ rơi ra ngoài."
+      - ""
+  notify-button:
+    slot: 24
+    material: BELL
+    name: "&8[&e⚙&8] &eThông Báo: {setting_notify}"
+    lore:
+      - ""
+      - " &7Bật/Tắt thông báo số lượng"
+      - " &7vật phẩm được đưa vào kho."
+      - " &7(Theo mode actionbar/title/subtitle)"
+      - ""
+  back-button:
+    slot: 49
+    material: REDSTONE
+    name: "&8[&c✖&8]"
+    lore: []

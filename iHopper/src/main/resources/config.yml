@@ -1,0 +1,161 @@
+settings:
+  data-file: playerdata.yml
+  # 0 = tat auto save theo chu ky, chi save khi reload/disable
+  save-interval-seconds: 300
+  number-format: "#,###.##"
+  auto-store-on-mine: true
+  player-settings-defaults:
+    auto-pickup: true
+    mine-to-storage: true
+    mine-notify: true
+  mine-notify:
+    # actionbar | title | subtitle | none
+    mode: actionbar
+    title-times:
+      fade-in: 5
+      stay: 35
+      fade-out: 10
+  economy-provider: "VAULT"
+  autosmelt:
+    glow: true
+    detect-by-lore: true
+    # Neu de trong, plugin se tu dong dung settings.autosmelt.lore de nhan dien
+    detection-lore:
+      - ""
+      - "  &8○ &#FFD666Tự động nung"
+      - ""
+    lore:
+      - ""
+      - "  &8○ &#FFD666Tự động nung"
+      - ""
+  explosion:
+    enabled: true
+    detect-by-lore: true
+    # Gioi han so block toi da bi pha moi lan kich hoat Explosion (-1 = khong gioi han)
+    max-blocks-per-trigger: 8
+    # Cooldown giua 2 lan Explosion cua cung nguoi choi (milliseconds)
+    cooldown-ms: 80
+    levels:
+      1:
+        # Ti le kich hoat no khi dao (%)
+        chance: 100
+        # Radius 1 = no 3x3 (cung mat phang)
+        radius: 1
+        # Neu de trong, plugin se tu dong dung lore de nhan dien
+        detection-lore:
+          - ""
+          - "  &8○ &#FF9D00Explosion I"
+          - ""
+        lore:
+          - ""
+          - "  &8○ &#FF9D00Explosion I"
+          - ""
+      2:
+        chance: 35
+        radius: 1
+        detection-lore:
+          - ""
+          - "  &8○ &#FF9D00Explosion II"
+          - ""
+        lore:
+          - ""
+          - "  &8○ &#FF9D00Explosion II"
+          - ""
+  dynamic-material:
+    default-max-storage: 100000
+  add-material:
+    # -1 = khong gioi han so loai vat lieu dong co the mo rong
+    default-limit: 20
+    # So slot tang them moi lan dung lenh upgrade vatlieu
+    upgrade-step: 1
+    # -1 = khong gioi han muc nang cap toi da
+    max-limit: -1
+  space-limit-upgrade:
+    # So luong suc chua tang them moi lan dung lenh upgrade spacelimit
+    default-step: 1000
+    # -1 = khong gioi han muc suc chua toi da sau khi nang cap
+    max-limit: -1
+
+minerals:
+  # Gia ban duoc doc tu prices.yml (sell-prices.<key>).
+  # Neu khoang san chua co gia trong prices.yml thi mac dinh la 0.
+
+  cobblestone:
+    material: COBBLESTONE
+    display-name: ""
+    max-storage: 100000
+
+  coal:
+    material: COAL
+    display-name: ""
+    max-storage: 100000
+
+  redstone:
+    material: REDSTONE
+    display-name: ""
+    max-storage: 100000
+
+  lapis:
+    material: LAPIS_LAZULI
+    display-name: ""
+    max-storage: 100000
+
+  raw_copper:
+    material: RAW_COPPER
+    display-name: ""
+    max-storage: 100000
+
+  raw_iron:
+    material: RAW_IRON
+    display-name: ""
+    max-storage: 100000
+
+  raw_gold:
+    material: RAW_GOLD
+    display-name: ""
+    max-storage: 100000
+
+  copper_ingot:
+    material: COPPER_INGOT
+    display-name: ""
+    max-storage: 100000
+
+  iron_ingot:
+    material: IRON_INGOT
+    display-name: ""
+    max-storage: 100000
+
+  gold_ingot:
+    material: GOLD_INGOT
+    display-name: ""
+    max-storage: 100000
+
+  diamond:
+    material: DIAMOND
+    display-name: ""
+    max-storage: 100000
+
+  emerald:
+    material: EMERALD
+    display-name: ""
+    max-storage: 100000
+
+  iron_block:
+    material: IRON_BLOCK
+    display-name: ""
+    max-storage: 100000
+
+  gold_block:
+    material: GOLD_BLOCK
+    display-name: ""
+    max-storage: 100000
+
+  diamond_block:
+    material: DIAMOND_BLOCK
+    display-name: ""
+    max-storage: 100000
+
+  emerald_block:
+    material: EMERALD_BLOCK
+    display-name: ""
+    max-storage: 100000

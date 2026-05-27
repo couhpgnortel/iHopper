@@ -1,0 +1,81 @@
+action:
+  title: "&8[&#CCEEDD&lSKYFREE&8] &8| {mineral_plain}"
+  size: 54
+
+  info-slot: 4
+  info-item:
+    use-mineral-icon: true
+    material: AUTO
+    name: "{mineral_plain}"
+    lore:
+      - ""
+      - " &7Dưới đây là thông tin   "
+      - " &7về loại khoáng sản:"
+      - ""
+      - "  &8○ &fSố lượng: &#CCFFCC{stored}"
+      - "  &8○ &fGiá: &#FFFFCC{price} Bạc"
+      - ""
+      - "&8[&aChọn thao tác phía dưới&8]"
+      - ""
+
+  decorations:
+    - material: CYAN_STAINED_GLASS_PANE
+      name: " "
+      slots: "0, 1, 7, 8, 45-48, 50-53"
+    - material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      slots: "2, 3, 5, 6"
+
+  back:
+    slot: 49
+    material: REDSTONE
+    name: " &8[&c✖&8] &8[ &#D66666&lQUAY LẠI &8] &8[&c✖&8] "
+    lore: []
+
+  withdraw:
+    material: LIME_WOOL
+    materials:
+      "ALL": CHEST_MINECART
+    amount-labels:
+      "ALL": "Tất Cả"
+    name: "&aRút &8[&f{amount_with_x}&8]"
+    lore:
+      - ""
+      - " &7Bấm để rút vật phẩm "
+      - " &7khỏi kho chứa."
+      - ""
+    slots:
+      "1": 19
+      "16": 20
+      "32": 21
+      "64": 22
+      "ALL": 24
+
+  sell:
+    material: YELLOW_WOOL
+    materials:
+      "ALL": TNT_MINECART
+    amount-labels:
+      "ALL": "Tất Cả"
+    name: "&eBán &8[&f{amount_with_x}&8]"
+    lore:
+      - ""
+      - " &7Bấm để bán tất cả "
+      - " &7vật phẩm trong kho."
+      - ""
+    slots:
+      "1": 28
+      "16": 29
+      "32": 30
+      "64": 31
+
+  sell-all:
+    slot: 25
+    material: TNT_MINECART
+    name: "&eBán &8[&fToàn Bộ&8]"
+    lore:
+      - ""
+      - "  &8○ &fSố lượng: &#CCFFCC{stored}  "
+      - "  &8○ &fGiá: &#FFFFCC{money} Bạc  "
+      - ""
+      - " &7Bấm để bán tất cả  "

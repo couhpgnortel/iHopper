@@ -1,0 +1,126 @@
+main:
+  title: "&8[&#88FFBB&lSKYFREE&8] &8| &8Kho Lưu Trữ                     &8[&#88FFBB&l{page}&8/&#88FFBB&l{total_pages}&8]"
+  size: 54
+  mineral-slots: [9-44]
+  mineral-slot-decorations:
+    - material: LIGHT_GRAY_STAINED_GLASS_PANE
+      name: ""
+  mineral-item:
+    use-mineral-icon: true
+    material: AUTO
+    name: "{mineral}"
+    lore:
+      - ""
+      - " &7Dưới đây là thông tin   "
+      - " &7về loại khoáng sản:"
+      - ""
+      - "  &8○ &fSố lượng: &#CCFFCC{stored}"
+      - "  &8○ &fGiới hạn: &#FFE4B5{limit}"
+      - "  &8○ &fGiá: &#FFFFCC{price} Bạc"
+      - ""
+      - "&8[&eClick &fchọn thao tác&8]"
+      - ""
+  player-head:
+    enabled: true
+    slot: 4
+    material: HEAD_PLAYER
+    name: "&8[&b{player}&8]"
+    lore:
+      - ""
+      - " &7Tổng khoáng sản: &f{total_minerals}"
+      - " &7Đang dùng kho: &f{used_minerals}"
+      - " &7Tổng vật liệu: &a{total_stored}"
+      - " &7Tổng giới hạn: &e{total_limit}"
+      - " &7Vật liệu: {dynamic_material_usage}" # {dynamic_material_usage_raw}
+      - ""
+  settings-button:
+    slot: 52
+    material: COMPARATOR
+    name: "&8[&b⚙&8] &bCài Đặt Kho"
+    lore:
+      - ""
+      - " &7Tự Động Nhặt: {setting_auto_pickup}"
+      - " &7Đào Vào Kho: {setting_mine_to_storage}"
+      - " &7Thông Báo: {setting_notify}"
+      - ""
+  add-material-button:
+    slot: 45
+    material: LIME_DYE
+    name: "&8[&a≈&8] &aThêm"
+    lore:
+      - ""
+      - " &7Thêm vật liệu mới "
+      - " &7vào kho chứa."
+      - ""
+  deposit-all-button:
+    slot: 46
+    material: GRAY_DYE
+    name: "&8[&e⬇&8] &eCất"
+    lore:
+      - ""
+      - " &7Click để cất vật liệu "
+      - " &7từ trong túi đồ."
+      - ""
+  sort:
+    default-mode: "id" # id | stored | price
+    default-descending: false
+  sort-button:
+    slot: 53
+    material: HOPPER
+    name: "&8[&e≡&8] &eSắp Xếp: &f{sort_mode} &7({sort_order_symbol})"
+    lore:
+      - ""
+      - " &7Kiểu hiện tại: &f{sort_mode}"
+      - " &7Chuột trái: &fĐổi kiểu (&e{sort_next_mode}&f)"
+      - " &7Chuột phải: &fĐảo chiều (&e{sort_order}&f)"
+      - ""
+  close-button:
+    slot: 49
+    material: REDSTONE
+    name: " &8[&c✖&8] &8[ &#D66666&lĐÓNG &8] &8[&c✖&8] "
+    lore: []
+  previous-page-button:
+    slot: 48
+    material: ARROW
+    name: "&#33BBDD◀ &8| &#33BBDDQuay Lại "
+    lore:
+      - ""
+      - " &7Click để quay lại "
+      - " &7trang trước."
+      - ""
+  next-page-button:
+    slot: 50
+    material: ARROW
+    name: "&#33BBDDTiếp Theo &8| &#33BBDD▶ "
+    lore:
+      - ""
+      - " &7Click để qua trang "
+      - " &7tiếp theo."
+      - ""
+  add-material-menu:
+    title: "&8[&#CCEEDD&lSKYFREE&8] &8| Thêm Vật Liệu"
+    input-slots: "4"
+    blacklist-materials:
+      - BEDROCK
+      - BARRIER
+      - COMMAND_BLOCK
+      - CHAIN_COMMAND_BLOCK
+      - REPEATING_COMMAND_BLOCK
+      - STRUCTURE_BLOCK
+      - JIGSAW
+      - _PICKAXE
+      # Hỗ trợ pattern:
+      # - "_PICKAXE" => chặn tất cả dụng cụ PICKAXE
+      # - "DIAMOND_*" => chặn toàn bộ item bắt đầu bằng DIAMOND_
+      # - "*_SWORD" => chặn toàn bộ item kết thúc bằng _SWORD
+    decorations:
+      - material: GRAY_STAINED_GLASS_PANE
+        name: " "
+        slots: "0-3, 5-8"
+  decorations:
+    - material: CYAN_STAINED_GLASS_PANE
+      name: " "
+      slots: "0, 1, 7, 8, 47, 51"
+    - material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      slots: "2, 3, 5, 6"
